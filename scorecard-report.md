@@ -4,7 +4,7 @@
 
 - **Repository**: `/home/runner/work/awesome-llm-security/awesome-llm-security`
 - **Languages**: none detected
-- **Assessed**: 2026-12-07 18:30 UTC
+- **Assessed**: 2026-12-15 00:36 UTC
 - **Checks**: 2/31 passed
 
 ## Summary
